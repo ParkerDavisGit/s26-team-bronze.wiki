@@ -1,1 +1,1 @@
-Author: Parker Mullenax
+**Author:** Parker Mullenax
