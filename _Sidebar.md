@@ -16,6 +16,7 @@
 ## Interfaces
 ---
 * [Login](Login)
+* [Register](Register)
 * [Recalls](Recalls)
 * [Pantry](Pantry)
 * [Settings](Settings)
