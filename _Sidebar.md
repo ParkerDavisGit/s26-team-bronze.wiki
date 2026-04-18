@@ -1,7 +1,7 @@
 ## General
 ---
 * [Home](Home)
-* [Table of Contents](link-to-page)
+* [Table of Contents](Table of Contents)
 * [Glossary & Definitions](link-to-page)
 * [References](link-to-page)
 <br>
