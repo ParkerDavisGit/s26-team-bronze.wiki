@@ -28,4 +28,9 @@
 * [Register An Account](How-to-Register-An-Account)
 * [Sign In](How-to-Sign-In)
 * [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
+* [Verify Your Email Address](How-to-Verify-Your-Email-Address)
+* [Update Your Email Address](How-to-Update-Your-Email-Address)
+* [Email Notification Settings](Email-Notification-Settings)
+* [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
+* [Troubleshooting Email Issues](Troubleshooting-Email-Issues)
 * [more ideas on recall products: how to notify user, how to filter products, etc...]
