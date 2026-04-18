@@ -1,0 +1,1 @@
+Instructions for performing core tasks within each interface (e.g., logging in, adding data, generating reports).
