@@ -22,6 +22,6 @@
 * [Logout](Logout)
 <br>
 
-## Tasks
+## Tasks (How to)
 ---
-* [Register An Account](link-to-page)
+* [Register An Account](Register-An-Account)
