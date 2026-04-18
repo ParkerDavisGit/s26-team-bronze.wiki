@@ -8,7 +8,7 @@
 
 ## Processes
 ---
-* [Account Creation & Onboarding](link-to-page)
+* [Account Creation](link-to-page)
 <br>
 
 ## Interfaces
