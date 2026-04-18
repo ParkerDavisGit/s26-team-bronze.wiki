@@ -8,6 +8,9 @@
 ## Processes
 ---
 * [Account Creation](Account-Creation)
+* [View Recalled Products](View-Recalled-Products)
+* [Adding Products into Inventory](Adding-Products-into-Inventory)
+* [Adjust the Settings Properly](Adjust-the-Settings-Properly)
 <br>
 
 ## Interfaces
