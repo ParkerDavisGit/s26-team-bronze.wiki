@@ -25,4 +25,7 @@
 
 ## Tasks (How to)
 ---
-* [Register An Account](Register-An-Account)
+* [Register An Account](How-to-Register-An-Account)
+* [Sign In](How-to-Sign-In)
+* [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
+* [more ideas on recall products: how to notify user, how to filter products, etc...]
