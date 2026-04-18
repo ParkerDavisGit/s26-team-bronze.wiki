@@ -1,8 +1,8 @@
 ## General
 ---
 * [Home](Home)
-* [Glossary & Definitions](link-to-page)
-* [References](link-to-page)
+* [Glossary & Definitions](Glossary-&-Definitions)
+* [References](References)
 <br>
 
 ## Processes
