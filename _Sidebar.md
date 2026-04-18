@@ -18,4 +18,4 @@
 
 ## Tasks
 ---
-*[Register An Account](link-to-page)
+* [Register An Account](link-to-page)
