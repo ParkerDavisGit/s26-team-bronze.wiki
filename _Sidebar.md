@@ -7,12 +7,16 @@
 
 ## Processes
 ---
-* [Account Creation](link-to-page)
+* [Account Creation](Account-Creation)
 <br>
 
 ## Interfaces
 ---
-* [Login](link-to-page)
+* [Login](Login)
+* [Recalls](Recalls)
+* [Pantry](Pantry)
+* [Settings](Settings)
+* [Logout](Logout)
 <br>
 
 ## Tasks
