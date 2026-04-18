@@ -28,6 +28,8 @@
 * [Register An Account](How-to-Register-An-Account)
 * [Sign In](How-to-Sign-In)
 * [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
+* [Removing Products from Inventory](How-to-Removing-Products-from-Inventory)
+* [Searching for Products](How-to-Search-for-Products)
 * [Verify Your Email Address](How-to-Verify-Your-Email-Address)
 * [Update Your Email Address](How-to-Update-Your-Email-Address)
 * [Email Notification Settings](Email-Notification-Settings)
