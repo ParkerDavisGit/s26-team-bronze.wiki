@@ -11,6 +11,7 @@
 * [View Recalled Products](View-Recalled-Products)
 * [Adding Products into Inventory](Adding-Products-into-Inventory)
 * [Adjust the Settings Properly](Adjust-the-Settings-Properly)
+* [Finding Recalled Products](Finding-Recalled-Products)
 <br>
 
 ## Interfaces
@@ -21,6 +22,7 @@
 * [Pantry](Pantry)
 * [Settings](Settings)
 * [Logout](Logout)
+* [Admin-Panel](Admin-Panel)
 <br>
 
 ## Tasks (How to)
