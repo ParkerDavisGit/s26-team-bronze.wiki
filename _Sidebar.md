@@ -30,9 +30,11 @@
 * [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
 * [Removing Products from Inventory](How-to-Removing-Products-from-Inventory)
 * [Searching for Products](How-to-Search-for-Products)
+* [Filter Products in Your Inventory](Filter-Products-in-Your-Inventory)
 * [Verify Your Email Address](How-to-Verify-Your-Email-Address)
 * [Update Your Email Address](How-to-Update-Your-Email-Address)
 * [Email Notification Settings](Email-Notification-Settings)
 * [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
 * [Troubleshooting Email Issues](Troubleshooting-Email-Issues)
+* [Troubleshooting Product Not Found](Troubleshooting-Product-Not-Found)
 * [more ideas on recall products: how to notify user, how to filter products, etc...]
