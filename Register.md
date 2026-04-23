@@ -22,7 +22,9 @@ This page allows new users to create a **Spoiler Alert** account using their ema
 <br />
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b66ea428-7509-4777-9033-249400fa8b35" width="450" alt="Register Page Mockup" />
+  
+<img width="438" height="494" alt="image" src="https://github.com/user-attachments/assets/ce87b6a7-bdd8-46f3-a2ef-f76e49fbd0f7" />
+
 </p>
 
 ---
@@ -33,4 +35,4 @@ This page allows new users to create a **Spoiler Alert** account using their ema
 * **Exit:** After clicking the **Sign Up** button, the application will redirect the user back to the **Log In** page to complete the process.
 
 ## Related Tasks
-* [ ] [How to Register](Link_to_task_page)
+* [ ] [Register An Account](How-to-Register-An-Account)
