@@ -39,4 +39,3 @@
 * [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
 * [Troubleshooting Email Issues](Troubleshooting-Email-Issues)
 * [Troubleshooting Product Not Found](Troubleshooting-Product-Not-Found)
-* [more ideas on recall products: how to notify user, how to filter products, etc...]
