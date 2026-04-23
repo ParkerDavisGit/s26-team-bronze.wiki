@@ -32,6 +32,7 @@ Once you have filled out all the information, click the yellow **Sign Up** butto
 1. Open the inbox of the email address you just registered with.
 2. Look for an automated verification email from **Spoiler Alert**.
 3. Open the email and click the provided verification link to activate your account.
+<img width="730" height="254" alt="image" src="https://github.com/user-attachments/assets/e035c770-c761-415c-8c26-908bcaea85e7" />
 
 ---
 
