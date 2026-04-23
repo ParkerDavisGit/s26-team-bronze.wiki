@@ -19,9 +19,10 @@ The process of identifying and displaying recalled products operates continuousl
 2. **Inventory Cross-Referencing:** The backend engine runs a comparative analysis, checking the Universal Product Codes (UPCs) and brand data from the updated recall list against the items stored in the user's personal inventory database.
 3. **Flagging & Alert Generation:** When a match is detected between the public recall data and the user's pantry, the system updates the status of that specific inventory record.
 4. **User Interface Display:** The flagged items are surfaced to the user in a dedicated "Recalls" view, isolating the dangerous items from the rest of their standard pantry for immediate visibility.
-5. **Notification:** After the recalled product been flagged,  **Spoiler Alert** will sent an notification email to user's registration email.
+5. **Notification: **After the recalled product been flagged, **Spoiler Alert** will sent an notification email to user's registration email.
 
 ---
 
 ## Related Tasks
 * [ ] [Recalls](Recalls)
+* [ ] [Settings](Settings)
