@@ -8,7 +8,7 @@ Keeping your **Spoiler Alert** inventory up to date is simple. User can add new 
 
 ---
 
-## 📦 Adding a Product via UPC
+## Adding a Product via UPC
 
 Follow these steps to log a new item into your inventory:
 
@@ -26,7 +26,7 @@ Follow these steps to log a new item into your inventory:
 > [!NOTE]  
 > Spoiler Alert connects directly with the OpenFoodFacts database to automatically pull in the product's name, brand, and details based on the UPC you just entered!
 
-1. Review the product details that appear on the screen to ensure they match your physical item.
+* Review the product details that appear on the screen to ensure they match your physical item.
 
 ---
 
