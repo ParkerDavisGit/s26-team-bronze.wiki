@@ -14,7 +14,7 @@ Follow these steps to log a new item into your inventory:
 
 ### Step 1: Navigate to the Inventory Page
 1. Ensure you are logged into your Spoiler Alert account.
-2. From your main dashboard, navigate to the **Pantry** page.
+2. From your main dashboard, navigate to the [Pantry](Pantry) page.
 
 ### Step 2: Locate and Enter the UPC
 1. Find the barcode on your physical food item or search online. 
