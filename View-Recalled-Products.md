@@ -24,5 +24,6 @@ The process of identifying and displaying recalled products operates continuousl
 ---
 
 ## Related Tasks
-* [ ] [Recalls](Recalls)
-* [ ] [Settings](Settings)
+* [ ] [Update Your Email Address](How-to-Update-Your-Email-Address)
+* [ ] [Email Notification Settings](Email-Notification-Settings)
+* [ ] [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
