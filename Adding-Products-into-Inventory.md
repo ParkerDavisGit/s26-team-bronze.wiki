@@ -23,4 +23,7 @@ When a user adds a new item to their inventory, the system executes the followin
 
 ## Related Tasks
 
-* [ ] How to Adding
+* [ ] [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
+* [ ] [Removing Products from Inventory](How-to-Removing-Products-from-Inventory)
+* [ ] [Searching for Products](How-to-Search-for-Products)
+* [ ] [Filter Products in Your Inventory](Filter-Products-in-Your-Inventory)
