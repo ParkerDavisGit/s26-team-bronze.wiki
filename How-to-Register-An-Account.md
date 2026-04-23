@@ -20,6 +20,7 @@ On the Registration page, complete the four required fields:
 * **Last Name:** Your last name.
 * **Email Address:** Enter a valid email. 
 * **Password:** Create a secure password for your account.
+<img width="427" height="483" alt="image" src="https://github.com/user-attachments/assets/a988ff0b-fe50-44b9-b41c-675db315dbb3" />
 
 ### Step 3: Submit Registration
 Once you have filled out all the information, click the yellow **Sign Up** button. The website will process your request and automatically redirect you back to the Log In page.
