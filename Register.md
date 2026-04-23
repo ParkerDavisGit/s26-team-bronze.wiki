@@ -31,7 +31,7 @@ This page allows new users to create a **Spoiler Alert** account using their ema
 
 ## Navigation
 
-* **Entry:** Users can reach this page by clicking the **Register** button on the [Log In](Link_to_login_page) page.
+* **Entry:** Users can reach this page by clicking the **Register** button on the [Login](Login) page.
 * **Exit:** After clicking the **Sign Up** button, the application will redirect the user back to the **Log In** page to login.
 
 ## Related Tasks
