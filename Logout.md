@@ -27,4 +27,4 @@ Because logging out is a critical security action, the interface is designed for
 ## Navigation Flow
 
 * **Entry:** The user can initiate this action from anywhere in the application by simply clicking the **Log Out** button in the navigation bar.
-* **Exit:** Upon clicking, the system processes the logout and automatically redirects the user back to the public **[Log In](Insert_Link_Here)** page.
+* **Exit:** Upon clicking, the system processes the logout and automatically redirects the user back to the public main page.
