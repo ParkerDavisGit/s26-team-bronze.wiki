@@ -22,7 +22,7 @@ Follow these steps to log a new item into your inventory:
 3. Click the **Add** button.
 <img width="595" height="251" alt="image" src="https://github.com/user-attachments/assets/6127bc49-be81-4dc3-885a-61a22c4ed0ac" />
 
-### Step 3: Verify and Save
+### Step 3: Verify
 > [!NOTE]  
 > Spoiler Alert connects directly with the OpenFoodFacts database to automatically pull in the product's name, brand, and details based on the UPC you just entered!
 
