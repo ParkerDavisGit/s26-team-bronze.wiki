@@ -36,4 +36,6 @@ Spoiler Alert is designed for precise, manual inventory tracking to ensure your 
 ---
 
 ## Related Tasks
-* [ ] 
+[] [Removing Products from Inventory](How-to-Removing-Products-from-Inventory)
+[] [Searching for Products](How-to-Search-for-Products)
+[] [Filter Products in Your Inventory](Filter-Products-in-Your-Inventory)
