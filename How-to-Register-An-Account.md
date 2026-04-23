@@ -6,11 +6,6 @@ Author: Shan Ibanez
 
 Welcome to **Spoiler Alert**! Creating an account is quick and easy. Follow these steps to set up your profile so you can start managing your inventory.
 
-## Prerequisites
-Before you begin, ensure you have:
-* An active, accessible email address (this will be your login username).
-* A secure password.
-
 ---
 
 ## Step-by-Step Guide
