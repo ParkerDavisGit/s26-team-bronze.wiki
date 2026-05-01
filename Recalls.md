@@ -41,4 +41,4 @@ The Recalls Page displays food recall information pulled from external data sour
 
 * Users can access this page from the main navigation bar after logging in.
 * From this page, users can navigate to the Home Page, Pantry Page, and Settings Page from the main navigation bar.
-* Users will be able to Log Out from the main navigation bar on this page.
+* Users will be able to log out from the main navigation bar on this page.
