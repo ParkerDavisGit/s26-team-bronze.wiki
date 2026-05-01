@@ -36,3 +36,4 @@ This page allows new users to create a **Spoiler Alert** account using their ema
 
 ## Related Tasks
 * [ ] [Register An Account](How-to-Register-An-Account)
+* [ ] [Verify Your Email Address](How-to-Verify-Your-Email-Address)
