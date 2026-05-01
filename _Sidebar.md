@@ -28,7 +28,7 @@
 ## Tasks (How to)
 ---
 * [Register An Account](How-to-Register-An-Account)
-* [Sign In](How-to-Sign-In)
+* [Log In](How-to-Log-In)
 * [Adding Products to Inventory](How-to-Adding-Products-to-Inventory)
 * [Removing Products from Inventory](How-to-Removing-Products-from-Inventory)
 * [Searching for Products](How-to-Search-for-Products)
