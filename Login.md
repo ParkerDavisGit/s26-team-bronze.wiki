@@ -36,4 +36,4 @@ The Login Page allows registered users to securely access their Spoiler Alert ac
   * Selecting Continue as Guest navigates to the Home Page
 
 ## Related Tasks
-* [ ] [How to Sign In](How-to-Sign-In)
+* [ ] [How to Log In](How-to-Log-In)
