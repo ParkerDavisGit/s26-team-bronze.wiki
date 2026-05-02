@@ -19,7 +19,7 @@ Follow these steps to remove an item from your inventory:
 #### Step 2: Find and Remove
 1. Look through your [Pantry](Pantry) items until you find the one you want to remove.
 2. In the top right of the item's card, click the red 'X'.
-INSERT IMG HERE
+<img width="1020" height="414" alt="removingproduct" src="https://github.com/user-attachments/assets/293d6031-1376-4441-b2d8-295b69f5e590" />
 
 ---
 
