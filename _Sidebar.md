@@ -38,7 +38,6 @@
 * [Clear and Refresh Recalls](How-to-Clear-Old-Recalls)
 * [Delete Your Account](How-to-Delete-Your-Account)
 * [Verify Your Email Address](How-to-Verify-Your-Email-Address)
-* [Update Your Email Address](How-to-Update-Your-Email-Address)
 * [Email Notification Settings](Email-Notification-Settings)
 * [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
 * [Troubleshooting Email Issues](Troubleshooting-Email-Issues)
