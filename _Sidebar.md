@@ -37,7 +37,6 @@
 * [Filter Recalls by Category](How-to-Filter-Recalls-by-Category)
 * [Clear and Refresh Recalls](How-to-Clear-Old-Recalls)
 * [Delete Your Account](How-to-Delete-Your-Account)
-* [Verify Your Email Address](How-to-Verify-Your-Email-Address)
 * [Email Notification Settings](Email-Notification-Settings)
 * [Understanding Recall Email Alerts](Understanding-Recall-Email-Alerts)
 * [Troubleshooting Email Issues](Troubleshooting-Email-Issues)
