@@ -10,21 +10,22 @@ The Recalls page lets you clear outdated recall data and repopulate it with the 
 ### 1. Go to the Recalls page
 Click **Recalls** in the navigation bar.
 
-![Recalls page overview](recalls-overview.png)
+<img width="788" height="712" alt="image" src="https://github.com/user-attachments/assets/f3895774-abce-49eb-9466-97d646dca851" />
 
 ### 2. Click Clear Recalls
 In the top bar, click the **Clear Recalls** button.
 
-![Clear Recalls button in the top bar](recalls-clear-button.png)
+<img width="1314" height="131" alt="image" src="https://github.com/user-attachments/assets/07114d6f-45a1-499d-9d1d-6f1aadd0405f" />
+
 
 ### 3. Confirm the action
 A confirmation prompt will appear asking if you are sure. Click **OK** to proceed.
 
-![Clear recalls confirmation prompt](recalls-clear-confirm.png)
+<img width="457" height="131" alt="image" src="https://github.com/user-attachments/assets/79888559-4365-478b-8a9c-747856bab26a" />
 
 All recalls will be removed from the database and the page will reload automatically.
 
-![Recalls page after clearing](recalls-cleared.png)
+<img width="457" height="131" alt="image" src="https://github.com/user-attachments/assets/1ad796b3-fe99-4974-a4d5-d858ef328abd" />
 
 > **Note:** This action is permanent and cannot be undone.
 
