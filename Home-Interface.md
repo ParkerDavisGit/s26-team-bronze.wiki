@@ -36,7 +36,7 @@ Below the stats cards, the three most recent FDA recalls are displayed. Each car
 
 Click **View Details** on any card to expand it and see the reason for recall, affected regions, and number of people affected.
 
-![Recent recall cards with View Details expanded](home-recent-recalls.png)
+<img width="900" height="553" alt="image" src="https://github.com/user-attachments/assets/3cb27b41-3390-4e42-8adb-3f5691391081" />
 
 ## Notes
 
