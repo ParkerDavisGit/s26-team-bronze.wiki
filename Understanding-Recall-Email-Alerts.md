@@ -20,7 +20,7 @@ The subject line will read:
 
 > 🚨 Important Food Safety Alert - [N] Product(s) Recalled
 
-![Recall alert email in inbox](recall-email-inbox.png)
+<img width="1034" height="736" alt="image" src="https://github.com/user-attachments/assets/f54e9bf7-1d6b-4c1c-8c15-46f525c7f660" />
 
 ## What's inside the email
 
