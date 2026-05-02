@@ -40,12 +40,10 @@ In the top bar, use the dropdown next to the refresh button to choose how far ba
 - **Past 90 days**
 - **Past year**
 
-![Time range dropdown next to the refresh button](recalls-refresh-dropdown.png)
 
 ### 2. Click ↻ Refresh from FDA
 Click the **↻ Refresh from FDA** button. The app will fetch the latest recall data from the FDA and add any new recalls to the database.
 
-![Refresh from FDA button](recalls-refresh-button.png)
 
 A confirmation message will appear showing how many new recalls were added. The page will reload automatically if new recalls are found.
 
