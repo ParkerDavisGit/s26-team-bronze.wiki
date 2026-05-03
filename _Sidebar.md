@@ -9,7 +9,6 @@
 ---
 * [Account Creation](Account-Creation)
 * [View Recalled Products](View-Recalled-Products)
-* [Finding Recalled Products](Finding-Recalled-Products)
 <br>
 
 ## Interfaces
