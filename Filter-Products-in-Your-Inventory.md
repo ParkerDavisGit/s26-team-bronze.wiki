@@ -22,8 +22,11 @@ Choose one or more of the following:
 ### 4. Apply filters
 Selected filters will update the displayed products in the pantry list.
 
-### 5. View filtered results
-Matching products will be shown based on the selected criteria.
+### 5. (Optional) Use the search bar
+If users prefer, they can type a product name or keyword into the search bar to quickly find specific items.
+
+### 6. View filtered results
+Matching products will be shown based on the selected criteria or search input.
 
 ## Notes
 * This feature is currently a work in progress and filtering functionality has not been fully implemented.
