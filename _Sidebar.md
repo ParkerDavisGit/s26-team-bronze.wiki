@@ -9,7 +9,6 @@
 ---
 * [Account Creation](Account-Creation)
 * [View Recalled Products](View-Recalled-Products)
-* [Adjust the Settings Properly](Adjust-the-Settings-Properly)
 * [Finding Recalled Products](Finding-Recalled-Products)
 <br>
 
